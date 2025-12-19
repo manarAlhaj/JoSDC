@@ -5,3 +5,5 @@ the scheduler
 the benchmarks instructions and data MIFs
 this phase and the previous one reports, they are separate. 
 
+
+PLEASE REFER TO THE REPORTS FOR ANY INFORMATION.
